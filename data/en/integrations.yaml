@@ -68,6 +68,11 @@
     A CloudEvents validation service
   url: https://joinup.ec.europa.eu/collection/interoperability-test-bed-repository/solution/cloudeventsvalidator
   logo: euvalidator.jpg
+- name: EventSourcingDB
+  description: |
+    EventSourcingDB is a database built for event sourcing. Every event it stores follows the CloudEvents format, extended by attributes for a tamper-evident hash chain and optional Ed25519 signatures. See [how EventSourcingDB uses CloudEvents](https://www.eventfoundation.io/docs/eventsourcingdb/cloud-events)
+  url: https://www.eventsourcingdb.io
+  logo: eventsourcingdb.svg
 - name: Falco
   description: |
     Falco is a threat detection engine for Kubernetes that can emit CloudEvents for security policy violations at runtime
